@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Panel Admin</title>
+</head>
+<body>
+
+<h1>Panel de Administración </h1>
+<p>Solo los administradores pueden ver esto.</p>
+
+<a href="/dashboard">Volver</a>
+
+</body>
+</html>
